@@ -1,0 +1,553 @@
+/* ============================================
+   RESPONSIVE DESIGN - TABLET & MOBILE
+   ============================================ */
+
+/* Large Screens (1024px and up) */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+
+    .hero-content {
+        gap: var(--spacing-2xl);
+    }
+
+    .about-content {
+        gap: var(--spacing-2xl);
+    }
+
+    .profile-placeholder {
+        width: 250px;
+        height: 250px;
+    }
+
+    .profile-icon {
+        font-size: 6rem;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        gap: var(--spacing-2xl);
+    }
+}
+
+/* Medium Screens (768px - 1023px) - Tablets */
+@media (max-width: 768px) {
+    /* Typography */
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.5rem;
+    }
+
+    /* Spacing */
+    section {
+        padding: var(--spacing-2xl) 0;
+    }
+
+    /* Navigation */
+    .nav-menu {
+        gap: var(--spacing-lg);
+    }
+
+    .nav-link {
+        font-size: 0.875rem;
+    }
+
+    /* Hero Section */
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+    }
+
+    .hero-image {
+        margin-top: var(--spacing-lg);
+    }
+
+    .profile-placeholder {
+        width: 280px;
+        height: 280px;
+    }
+
+    .profile-icon {
+        font-size: 7rem;
+    }
+
+    .hero-buttons {
+        gap: var(--spacing-md);
+    }
+
+    /* About Section */
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+
+    .highlight-item {
+        padding: var(--spacing-md);
+    }
+
+    .pharma-illustration {
+        gap: var(--spacing-md);
+    }
+
+    .illustration-item {
+        font-size: 3.5rem;
+    }
+
+    /* Education Section */
+    .education-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    /* Experience Section */
+    .experience-timeline::before {
+        left: 0;
+        width: 3px;
+    }
+
+    .timeline-marker {
+        left: 0;
+    }
+
+    .timeline-content {
+        width: 100%;
+        padding: 0 0 var(--spacing-lg) 40px;
+        text-align: left !important;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-content {
+        text-align: left !important;
+        margin-left: 0 !important;
+    }
+
+    .timeline-item:nth-child(even) .timeline-content {
+        margin-left: 0 !important;
+    }
+
+    .experience-card {
+        border-left: 4px solid var(--pharma-blue) !important;
+    }
+
+    .timeline-item:nth-child(even) .experience-card {
+        border-right: none !important;
+    }
+
+    /* Skills Section */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    /* Contact Section */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+    }
+
+    .contact-form {
+        margin-top: var(--spacing-lg);
+    }
+}
+
+/* Small Screens (480px - 767px) - Mobile Phones */
+@media (max-width: 480px) {
+    :root {
+        --font-size-xl: 1.25rem;
+        --font-size-2xl: 1.75rem;
+        --font-size-3xl: 2rem;
+        --font-size-4xl: 2.25rem;
+        --spacing-lg: 1.5rem;
+        --spacing-xl: 2rem;
+        --spacing-2xl: 3rem;
+        --spacing-3xl: 4rem;
+    }
+
+    /* Container */
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+
+    /* Typography */
+    p {
+        font-size: var(--font-size-sm);
+    }
+
+    /* Navigation */
+    .navbar {
+        padding: var(--spacing-sm) 0;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: var(--spacing-lg);
+        gap: var(--spacing-md);
+        box-shadow: var(--shadow-lg);
+        z-index: 999;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: var(--spacing-2xl) 0;
+    }
+
+    .hero-content {
+        gap: var(--spacing-lg);
+    }
+
+    .hero-title {
+        font-size: 1.75rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.25rem;
+    }
+
+    .hero-description {
+        font-size: var(--font-size-base);
+        line-height: 1.6;
+    }
+
+    .profile-placeholder {
+        width: 200px;
+        height: 200px;
+    }
+
+    .profile-icon {
+        font-size: 5rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .shape {
+        font-size: 2.5rem !important;
+    }
+
+    .shape-1 {
+        font-size: 2rem !important;
+    }
+
+    .shape-2 {
+        font-size: 1.5rem !important;
+    }
+
+    .shape-3 {
+        font-size: 1.75rem !important;
+    }
+
+    /* Section Title */
+    .section-title {
+        font-size: 1.75rem;
+        margin-bottom: var(--spacing-lg);
+        padding-bottom: var(--spacing-md);
+    }
+
+    /* About Section */
+    .about-intro {
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .about-highlights {
+        gap: var(--spacing-md);
+        margin-top: var(--spacing-lg);
+    }
+
+    .highlight-item {
+        padding: var(--spacing-md);
+    }
+
+    .highlight-icon {
+        font-size: 1.75rem;
+    }
+
+    .highlight-item h3 {
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-xs);
+    }
+
+    .highlight-item p {
+        font-size: var(--font-size-xs);
+    }
+
+    .pharma-illustration {
+        gap: var(--spacing-md);
+    }
+
+    .illustration-item {
+        font-size: 2.5rem;
+    }
+
+    /* Education Section */
+    .education-card {
+        padding: var(--spacing-lg);
+    }
+
+    .education-header {
+        gap: var(--spacing-md);
+    }
+
+    .education-icon {
+        font-size: 2rem;
+    }
+
+    .education-header h3 {
+        font-size: var(--font-size-base);
+    }
+
+    .institution {
+        font-size: var(--font-size-sm);
+    }
+
+    .details {
+        font-size: var(--font-size-xs);
+    }
+
+    /* Experience Section */
+    .experience-timeline {
+        padding: var(--spacing-md) 0;
+    }
+
+    .timeline-content {
+        padding-left: 30px;
+        padding-bottom: var(--spacing-lg);
+    }
+
+    .experience-card {
+        padding: var(--spacing-lg);
+    }
+
+    .experience-title {
+        font-size: var(--font-size-base);
+    }
+
+    .experience-company {
+        font-size: var(--font-size-sm);
+    }
+
+    .experience-description {
+        font-size: var(--font-size-sm);
+    }
+
+    .experience-tasks li {
+        font-size: var(--font-size-xs);
+        gap: var(--spacing-md);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .task-icon {
+        font-size: 1rem;
+    }
+
+    /* Skills Section */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .skill-category {
+        padding: var(--spacing-lg);
+    }
+
+    .category-title {
+        font-size: var(--font-size-base);
+        gap: var(--spacing-sm);
+    }
+
+    .category-icon {
+        font-size: 1.5rem;
+    }
+
+    .skill-name {
+        font-size: var(--font-size-sm);
+    }
+
+    /* Contact Section */
+    .contact-info h3 {
+        font-size: 1.5rem;
+    }
+
+    .contact-item {
+        padding: var(--spacing-md);
+        gap: var(--spacing-sm);
+    }
+
+    .contact-icon {
+        font-size: 1.25rem;
+    }
+
+    .contact-text {
+        font-size: var(--font-size-sm);
+    }
+
+    .contact-form {
+        padding: var(--spacing-lg);
+    }
+
+    .form-group {
+        margin-bottom: var(--spacing-md);
+    }
+
+    .form-group label {
+        font-size: var(--font-size-sm);
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: var(--spacing-sm);
+        font-size: var(--font-size-base);
+    }
+
+    /* Footer */
+    .footer-content p {
+        font-size: var(--font-size-xs);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .footer-links {
+        font-size: var(--font-size-xs);
+    }
+}
+
+/* Extra Small Screens (less than 480px) */
+@media (max-width: 360px) {
+    .hero-title {
+        font-size: 1.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-tagline {
+        font-size: var(--font-size-sm);
+        padding: var(--spacing-xs) var(--spacing-md);
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .profile-placeholder {
+        width: 150px;
+        height: 150px;
+    }
+
+    .profile-icon {
+        font-size: 3.5rem;
+    }
+
+    .btn {
+        padding: var(--spacing-md) var(--spacing-md);
+        font-size: var(--font-size-sm);
+    }
+
+    .nav-link {
+        font-size: 0.75rem;
+    }
+
+    .logo-text {
+        display: none;
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .btn {
+        padding: var(--spacing-lg) var(--spacing-xl);
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 16px;
+    }
+
+    .nav-link {
+        padding: var(--spacing-md) 0;
+    }
+}
+
+/* Print Styles */
+@media print {
+    nav,
+    .hero-buttons,
+    .contact-form,
+    .footer {
+        display: none;
+    }
+
+    body {
+        font-size: 12pt;
+        color: black;
+    }
+
+    a {
+        color: black;
+        text-decoration: underline;
+    }
+
+    .section-title {
+        page-break-after: avoid;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+}
